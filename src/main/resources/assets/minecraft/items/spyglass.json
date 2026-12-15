@@ -1,0 +1,1031 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:component",
+  "component": "minecraft:custom_name",
+  "cases": [
+   {
+    "when": "APPLE VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Apple Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Apple vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "BLACK VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "BLUE VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "BLUEBERRY VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "BUBBLEGUM VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "Black Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "Black vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "Blue Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Blue vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Blueberry Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Blueberry vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Bubblegum Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "Bubblegum vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "CHERRY VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Cherry Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Cherry vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "GRAPE VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "GREEN VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Grape Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "Grape vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "Green Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Green vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "ICE VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Ice Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Ice vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "LEMON VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "LIME VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Lemon Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Lemon vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Lime Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Lime vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "MANGO VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "MINT VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "Mango Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Mango vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Mint Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "Mint vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "ORANGE VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "Orange Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "Orange vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "PINK VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "PURPLE VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "Pink Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "Pink vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "Purple Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "Purple vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "RAINBOW VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "RED VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Rainbow Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "Rainbow vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "Red Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Red vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "STRAWBERRY VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Strawberry Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Strawberry vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_white"
+    }
+   },
+   {
+    "when": "Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_white"
+    }
+   },
+   {
+    "when": "Vape Apple",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Vape Black",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "Vape Blue",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Vape Blueberry",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Vape Bubblegum",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "Vape Cherry",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Vape Grape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "Vape Green",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Vape Ice",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "Vape Lemon",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Vape Lime",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "Vape Mango",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Vape Mint",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "Vape Orange",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "Vape Pink",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "Vape Purple",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "Vape Rainbow",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "Vape Red",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Vape Strawberry",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "Vape Yellow",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "YELLOW VAPE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Yellow Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "Yellow vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "apple Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "apple vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "black Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "black vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "blue Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "blue vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "blueberry Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "blueberry vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "bubblegum Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "bubblegum vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "cherry Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "cherry vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "grape Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "grape vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "green Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "green vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "ice Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "ice vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "lemon Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "lemon vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "lime Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "lime vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "mango Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "mango vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "mint Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "mint vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "orange Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "orange vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "pink Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "pink vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "purple Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "purple vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "rainbow Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "rainbow vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "red Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "red vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "strawberry Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "strawberry vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_white"
+    }
+   },
+   {
+    "when": "vape apple",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "vape black",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_black"
+    }
+   },
+   {
+    "when": "vape blue",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "vape blueberry",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "vape bubblegum",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "vape cherry",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "vape grape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "vape green",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "vape ice",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_blue"
+    }
+   },
+   {
+    "when": "vape lemon",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "vape lime",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_green"
+    }
+   },
+   {
+    "when": "vape mango",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "vape mint",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_mint"
+    }
+   },
+   {
+    "when": "vape orange",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_orange"
+    }
+   },
+   {
+    "when": "vape pink",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_pink"
+    }
+   },
+   {
+    "when": "vape purple",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_purple"
+    }
+   },
+   {
+    "when": "vape rainbow",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_rainbow"
+    }
+   },
+   {
+    "when": "vape red",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "vape strawberry",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_red"
+    }
+   },
+   {
+    "when": "vape yellow",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "yellow Vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   },
+   {
+    "when": "yellow vape",
+    "model": {
+     "type": "minecraft:model",
+     "model": "spyglassvape:item/vape_yellow"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:select",
+   "property": "minecraft:display_context",
+   "cases": [
+    {
+     "when": [
+      "gui",
+      "ground",
+      "fixed"
+     ],
+     "model": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/spyglass"
+     }
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/spyglass_in_hand"
+   }
+  }
+ }
+}
